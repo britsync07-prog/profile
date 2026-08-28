@@ -73,6 +73,7 @@ Currently I am deepening two tracks: programmatic SEO platforms on Cloudflare Wo
 
 ## Connect
 
+- Email: `saimon@ascentraconsulting.co.uk`
 - GitHub: [github.com/britsync07-prog](https://github.com/britsync07-prog) - the primary place to reach me
 - Location/Timezone: Bangladesh (GMT+6), comfortable with async collaboration across time zones
 - Collaboration: open an issue or discussion on any repository above - bug reports and feedback on the live deployments are especially welcome.
