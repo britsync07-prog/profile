@@ -75,6 +75,7 @@ Currently I am deepening two tracks: programmatic SEO platforms on Cloudflare Wo
 
 - Email: `saimon@ascentraconsulting.co.uk`
 - GitHub: [github.com/britsync07-prog](https://github.com/britsync07-prog) - the primary place to reach me
+- LinkedIn: [Musfiqur Rahman Saimon](https://www.linkedin.com/in/musfiqur-rahman-saimon-a5994b3aa)
 - Location/Timezone: Bangladesh (GMT+6), comfortable with async collaboration across time zones
 - Collaboration: open an issue or discussion on any repository above - bug reports and feedback on the live deployments are especially welcome.
 - Availability: open to freelance builds, SEO-platform work and edge-deployment consulting.
